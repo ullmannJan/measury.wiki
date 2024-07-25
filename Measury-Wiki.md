@@ -1,6 +1,6 @@
 Welcome to the measury wiki!
 
-Here is a list of links:
+# Getting Started
 
 - [[Controls and Shortcuts]]
 - 
